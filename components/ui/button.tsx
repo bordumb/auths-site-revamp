@@ -1,3 +1,5 @@
+'use client'
+
 import * as React from "react"
 import { cn } from "@/lib/utils"
 
@@ -19,9 +21,9 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     }
 
     const sizes = {
-      default: "h-10 px-4 py-2 text-sm",
+      default: "h-11 px-6 py-2 text-base",
       sm: "h-8 px-3 text-xs rounded-sm",
-      lg: "h-12 px-8 text-base rounded-lg",
+      lg: "h-14 px-8 py-3 text-base",
     }
 
     return (
