@@ -1,0 +1,3 @@
+module.exports=[21658,a=>{"use strict";var b=a.i(79699);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:"bg-white text-black dark:bg-dark-bg dark:text-white",children:a})})},"metadata",0,{title:"Auths — One Identity. Everywhere.",description:"Decentralized identity infrastructure for developers. Works offline. No vendor lock-in.",viewport:"width=device-width, initial-scale=1, maximum-scale=5",authors:[{name:"Auths"}],robots:"index, follow"}])},28055,a=>{a.n(a.i(21658))}];
+
+//# sourceMappingURL=workspace_repositories_auths-base_auths-site-revamp_app_layout_tsx_0ycnkeq._.js.map
