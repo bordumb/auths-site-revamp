@@ -1,16 +1,31 @@
+'use client'
+
+import { Navigation } from '@/components/Navigation'
+import { Hero } from '@/components/Hero'
+import { ProblemStatement } from '@/components/ProblemStatement'
+import { MultideviceSection } from '@/components/MultideviceSection'
+import { AgentIdentity } from '@/components/AgentIdentity'
+import { PositioningCallout } from '@/components/PositioningCallout'
+import { SupplyChain } from '@/components/SupplyChain'
+import { CompetitiveTable } from '@/components/CompetitiveTable'
+import { Architecture } from '@/components/Architecture'
+import { StartBuilding } from '@/components/StartBuilding'
+import { Footer } from '@/components/Footer'
+
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <section className="flex items-center justify-center h-screen bg-gradient-to-b from-white to-gray-50">
-        <div className="text-center">
-          <h1 className="text-5xl font-bold font-display mb-4">
-            One Identity. Everywhere.
-          </h1>
-          <p className="text-xl text-gray-600 mb-8">
-            Auths is under construction. Check back soon.
-          </p>
-        </div>
-      </section>
+      <Navigation />
+      <Hero />
+      <ProblemStatement />
+      <MultideviceSection />
+      <AgentIdentity />
+      <PositioningCallout />
+      <SupplyChain />
+      <CompetitiveTable />
+      <Architecture />
+      <StartBuilding />
+      <Footer />
     </main>
   )
 }
